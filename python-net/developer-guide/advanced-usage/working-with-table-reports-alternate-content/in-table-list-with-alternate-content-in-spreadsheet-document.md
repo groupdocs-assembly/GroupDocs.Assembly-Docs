@@ -12,7 +12,7 @@ hideChildren: False
 
 ## In-Table List With Alternate Content in Microsoft Excel Document
 
-### Creating a In-Table List With Alternate Content
+### Creating an In-Table List With Alternate Content
 
 Practicing the following steps you can create In-Table List With Alternate Content Template in MS Excel 2013.
 

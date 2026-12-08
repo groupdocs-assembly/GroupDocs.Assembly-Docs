@@ -12,7 +12,7 @@ hideChildren: False
 
 ## In-Table List with Filtering, Grouping, and Ordering in Microsoft PowerPoint Document
 
-### Creating a In-Table List with Filtering, Grouping, and Ordering
+### Creating an In-Table List with Filtering, Grouping, and Ordering
 
 Practicing the following steps you can create In-Table List with Filtering, Grouping, and Ordering Template in MS PowerPoint 2013.
 
