@@ -12,7 +12,7 @@ hideChildren: False
 
 ## In-Table List in Microsoft PowerPoint Document
 
-### Creating a In-Table List
+### Creating an In-Table List
 
 Practicing the following steps you can create In-Table List Template in MS PowerPoint 2013.
 
