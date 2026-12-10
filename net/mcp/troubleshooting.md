@@ -59,7 +59,7 @@ Start Docker Desktop (or `dockerd`). The installer's preflight detects this **be
 
 ## Pinning a version
 
-`dnx GroupDocs.Assembly.Mcp --yes` resolves the latest stable release on every launch. For shared or committed configurations, pin it — `dnx GroupDocs.Assembly.Mcp@26.11.0 --yes`, or the image tag `:26.11.0` instead of `:latest`.
+`dnx GroupDocs.Assembly.Mcp --yes` resolves the latest stable release on every launch. For shared or committed configurations, pin it — `dnx GroupDocs.Assembly.Mcp@26.12.1 --yes`, or the image tag `:26.12.1` instead of `:latest`.
 
 ## Verifying an installation end-to-end
 

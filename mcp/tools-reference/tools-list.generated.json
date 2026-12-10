@@ -1,6 +1,6 @@
 {
-  "serverVersion": "26.11.0",
-  "capturedFrom": "GroupDocs.Assembly.Mcp@26.11.0",
+  "serverVersion": "26.12.1",
+  "capturedFrom": "GroupDocs.Assembly.Mcp@26.12.1",
   "tools": [
     {
       "name": "get_template_fields",

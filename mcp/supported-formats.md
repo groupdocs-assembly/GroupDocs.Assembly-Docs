@@ -9,7 +9,7 @@ productName: GroupDocs.Assembly MCP Server
 toc: True
 ---
 
-The lists below are what [`get_supported_formats`]({{< ref "assembly/mcp/tools-reference/get-supported-formats.md" >}}) returns on server 26.11.0. The library's canonical matrix: [supported document formats]({{< ref "assembly/net/getting-started/supported-document-formats.md" >}}).
+The lists below are what [`get_supported_formats`]({{< ref "assembly/mcp/tools-reference/get-supported-formats.md" >}}) returns on server 26.12.1. The library's canonical matrix: [supported document formats]({{< ref "assembly/net/getting-started/supported-document-formats.md" >}}).
 
 ## Templates and what they can be saved as
 

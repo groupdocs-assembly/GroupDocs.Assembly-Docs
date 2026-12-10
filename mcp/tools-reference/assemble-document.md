@@ -7,7 +7,7 @@ description: "The assemble_document MCP tool fills a Word, Excel, PowerPoint, Ma
 keywords: assemble_document MCP tool, generate document from template AI, fill Word template JSON, generate PDF from template locally, report from CSV MCP
 productName: GroupDocs.Assembly MCP Server
 generated: true
-serverVersion: 26.11.0
+serverVersion: 26.12.1
 toc: True
 ---
 

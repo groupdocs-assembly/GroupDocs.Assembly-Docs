@@ -15,7 +15,7 @@ Everything needed to **install and run** the GroupDocs.Assembly MCP server on th
 
 | The .NET build at a glance | |
 |---|---|
-| Package | [`GroupDocs.Assembly.Mcp`](https://www.nuget.org/packages/GroupDocs.Assembly.Mcp) (current **26.11.0**) |
+| Package | [`GroupDocs.Assembly.Mcp`](https://www.nuget.org/packages/GroupDocs.Assembly.Mcp) (current **26.12.1**) |
 | One-command run | `dnx GroupDocs.Assembly.Mcp --yes` |
 | Container images | `ghcr.io/groupdocs-assembly/assembly-net-mcp` · `groupdocs/assembly-net-mcp` |
 | Prerequisites | [.NET 10 SDK](https://dotnet.microsoft.com/download/dotnet/10.0) for the NuGet channel, or Docker |

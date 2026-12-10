@@ -7,7 +7,7 @@ description: "The get_template_fields MCP tool lists a document template's tags,
 keywords: get_template_fields MCP tool, what fields does a template need, template data schema AI, JSON skeleton from Word template
 productName: GroupDocs.Assembly MCP Server
 generated: true
-serverVersion: 26.11.0
+serverVersion: 26.12.1
 toc: True
 ---
 

@@ -7,7 +7,7 @@ description: "The assemble_per_record MCP tool performs a mail merge: one docume
 keywords: assemble_per_record MCP tool, mail merge AI agent, one document per record, generate letters per customer, bulk PDF generation MCP
 productName: GroupDocs.Assembly MCP Server
 generated: true
-serverVersion: 26.11.0
+serverVersion: 26.12.1
 toc: True
 ---
 

@@ -7,7 +7,7 @@ description: "The get_supported_formats MCP tool lists the template formats Grou
 keywords: get_supported_formats MCP, template formats document generation, save template as PDF, data formats JSON XML CSV
 productName: GroupDocs.Assembly MCP Server
 generated: true
-serverVersion: 26.11.0
+serverVersion: 26.12.1
 toc: True
 ---
 

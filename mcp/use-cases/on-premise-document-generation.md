@@ -60,10 +60,10 @@ docker run --rm -i --user "$(id -u):$(id -g)" \
   -e GROUPDOCS_MCP_STORAGE_PATH=/data \
   -e GROUPDOCS_LICENSE_PATH=/license/GroupDocs.Assembly.lic \
   --network none \
-  ghcr.io/groupdocs-assembly/assembly-net-mcp:26.11.0
+  ghcr.io/groupdocs-assembly/assembly-net-mcp:26.12.1
 ```
 
-* Pin the tag (`:26.11.0`, not `:latest`).
+* Pin the tag (`:26.12.1`, not `:latest`).
 * `--network none` makes URL-loading tags fail instead of fetching — and rules out metered licensing, so use a license file.
 * License read-only; the image runs in UTC (dates in data are not shifted).
 * `--user` is for Linux: the image runs as a non-root user (uid 1654), and the generated documents must be written into a folder you own. In a JSON client config write the numbers (`"--user", "1000:1000"`, from `id -u` and `id -g`) — clients run no shell.

@@ -7,7 +7,7 @@ description: "The get_document_info MCP tool inspects a template or a data file 
 keywords: get_document_info MCP, inspect data file AI agent, spreadsheet columns MCP, template info document generation
 productName: GroupDocs.Assembly MCP Server
 generated: true
-serverVersion: 26.11.0
+serverVersion: 26.12.1
 toc: True
 ---
 

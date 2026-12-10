@@ -117,8 +117,8 @@ Ask your agent *"what is the license status of the assembly server?"*. The [`get
   "licensed": true,
   "source": "metered-keys",
   "consumption": { "quantity": 1234.5678, "credit": 9642.0 },
-  "server": { "name": "GroupDocs.Assembly.Mcp", "version": "26.11.0" },
-  "engine": { "name": "GroupDocs.Assembly", "version": "26.7" }
+  "server": { "name": "GroupDocs.Assembly.Mcp", "version": "26.12.1" },
+  "engine": { "name": "GroupDocs.Assembly", "version": "26.11" }
 }
 ```
 
